@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberShield Awareness</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">CYBERSHIELD / AWARENESS LAB</p>
+      <h1>Pause. Verify. Protect.</h1>
+      <p class="intro">A source-backed assistant for everyday cybersecurity decisions.</p>
+    </div>
+    <div class="signal" aria-label="Safety status"><span></span> Guidance mode online</div>
+  </header>
+  <main class="layout">
+    <section class="panel chat-panel">
+      <div class="panel-heading"><h2>Ask the analyst</h2><span>Source-backed local knowledge</span></div>
+      <div id="chat-log" class="chat-log" aria-live="polite"><div class="bubble assistant">Ask about phishing, passwords and MFA, malware, ransomware, scams, data breaches, public Wi-Fi, software updates, lost devices, or safe browsing.</div></div>
+      <form id="chat-form" class="chat-form">
+        <label class="sr-only" for="question">Your cybersecurity question</label>
+        <input id="question" autocomplete="off" placeholder="Is this login email a phishing attempt?" required>
+        <button type="submit">Ask</button>
+      </form>
+    </section>
+  </main>
+  <footer>Educational prototype. For active incidents, contact your institution's IT/security team.</footer>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

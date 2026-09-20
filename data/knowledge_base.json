@@ -1,0 +1,1409 @@
+[
+  {
+    "id": "KB-PHISHING-001",
+    "topic": "phishing",
+    "title": "Recognize and report phishing",
+    "keywords": [
+      "phishing",
+      "phishing email",
+      "suspicious link",
+      "fake login",
+      "credential"
+    ],
+    "answer": "Phishing is a deceptive message that tries to make you reveal information or open a harmful link. Pause before clicking, inspect the sender and domain, avoid entering passwords through message links, verify unusual requests through a separate channel, and report the message using your organization's process. If you entered a password, change it from the real site and notify the appropriate administrator.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/avoiding-social-engineering-and-phishing-attacks"
+  },
+  {
+    "id": "KB-PASSWORD-001",
+    "topic": "passwords",
+    "title": "Use strong, unique passwords",
+    "keywords": [
+      "password",
+      "passphrase",
+      "multi factor",
+      "mfa",
+      "2fa",
+      "account security"
+    ],
+    "answer": "Use a long, unique password or passphrase for every important account. A password manager can generate and store unique passwords. Turn on multi-factor authentication, preferably with an authenticator app or security key when available, and never share verification codes with someone who contacted you unexpectedly.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-MALWARE-001",
+    "topic": "malware",
+    "title": "Reduce malware risk",
+    "keywords": [
+      "malware",
+      "virus",
+      "trojan",
+      "download",
+      "attachment",
+      "antivirus"
+    ],
+    "answer": "Reduce malware risk by keeping your operating system, browser, and applications updated; downloading software only from trusted sources; scanning unexpected attachments; and using reputable security software. Do not disable security controls to run an unknown file. If you suspect infection, disconnect the device from networks and contact support rather than deleting evidence or experimenting with unknown tools.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/malware"
+  },
+  {
+    "id": "KB-RANSOMWARE-001",
+    "topic": "ransomware",
+    "title": "Prepare for and respond to ransomware",
+    "keywords": [
+      "ransomware",
+      "encrypted files",
+      "extortion",
+      "backup",
+      "locked files"
+    ],
+    "answer": "Keep offline or otherwise isolated backups and test that they can be restored. Keep systems patched and use least privilege. If ransomware is suspected, isolate affected devices from networks, preserve relevant evidence, and contact your IT or incident response team. Do not assume that paying guarantees recovery or prevents data disclosure.",
+    "source": "CISA, StopRansomware",
+    "source_url": "https://www.cisa.gov/stopransomware"
+  },
+  {
+    "id": "KB-SCAM-001",
+    "topic": "scams",
+    "title": "Spot online scams and social engineering",
+    "keywords": [
+      "scam",
+      "social engineering",
+      "urgent",
+      "impersonation",
+      "gift card",
+      "investment"
+    ],
+    "answer": "Scams often combine urgency, secrecy, authority, and an unusual payment or information request. Stop and verify the person independently using a known phone number or official website. Never send gift cards, cryptocurrency, passwords, or one-time codes because someone demanded them in a message or call. Preserve the message and report it to the platform, institution, or relevant authorities.",
+    "source": "FTC, How To Avoid a Scam",
+    "source_url": "https://consumer.ftc.gov/articles/how-avoid-scam"
+  },
+  {
+    "id": "KB-BROWSING-001",
+    "topic": "safe browsing",
+    "title": "Browse safely",
+    "keywords": [
+      "safe browsing",
+      "browser",
+      "website",
+      "https",
+      "public wifi",
+      "privacy"
+    ],
+    "answer": "Keep your browser updated, review the domain carefully, and treat HTTPS as encryption in transit rather than proof that a site is trustworthy. Use unique passwords and MFA, limit sensitive activity on untrusted networks, review permissions, and avoid installing browser extensions or software you do not need.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-UPDATES-001",
+    "topic": "software updates",
+    "title": "Keep software and devices updated",
+    "keywords": [
+      "update",
+      "patch",
+      "software update",
+      "operating system",
+      "browser update",
+      "outdated"
+    ],
+    "answer": "Install security updates for your operating system, browser, apps, and device firmware promptly, ideally with automatic updates enabled. Updates often fix security weaknesses that attackers already know how to exploit. Download updates only through the device, app, or vendor's official update mechanism; be cautious of unexpected pop-ups that claim an update is required.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-BREACH-001",
+    "topic": "data breach",
+    "title": "Respond to an account data breach",
+    "keywords": [
+      "data breach",
+      "breach",
+      "leak",
+      "leaked password",
+      "compromised account",
+      "account hacked"
+    ],
+    "answer": "If a service reports a breach, change that account's password immediately and change any other account where you reused it. Use a unique password from a password manager and turn on MFA. Review recent account activity, recovery email addresses, forwarding rules, and payment details. Be wary of follow-up phishing messages that exploit news of the breach.",
+    "source": "FTC, What To Do If Your Personal Information Is Compromised",
+    "source_url": "https://consumer.ftc.gov/articles/what-know-about-identity-theft"
+  },
+  {
+    "id": "KB-WIFI-001",
+    "topic": "public wifi",
+    "title": "Use public Wi-Fi carefully",
+    "keywords": [
+      "public wifi",
+      "public wi-fi",
+      "coffee shop wifi",
+      "airport wifi",
+      "hotspot",
+      "wireless network"
+    ],
+    "answer": "Treat public Wi-Fi as untrusted. Confirm the network name with staff, avoid sensitive work when possible, and use websites or apps protected by HTTPS. Do not share files, enable device discovery, or connect automatically to unknown networks. Keep your device updated and use your organization's approved VPN when one is provided; a VPN does not make a malicious website safe.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-LOST-DEVICE-001",
+    "topic": "lost device",
+    "title": "Protect a lost or stolen device",
+    "keywords": [
+      "lost phone",
+      "stolen phone",
+      "lost laptop",
+      "stolen laptop",
+      "device stolen",
+      "remote wipe"
+    ],
+    "answer": "If a device is lost or stolen, use its trusted device-finding service to locate, lock, or erase it if appropriate. Change passwords for accounts that were signed in on the device, especially email, banking, and school or work accounts, and notify your IT team if it held organizational data. Report theft to local authorities when needed and preserve the device's identifying details for the report.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-USB-001",
+    "topic": "removable media",
+    "title": "Handle USB drives and external media safely",
+    "keywords": [
+      "usb",
+      "flash drive",
+      "thumb drive",
+      "external drive",
+      "removable media",
+      "unknown device"
+    ],
+    "answer": "Do not connect an unknown USB drive or other removable media to your computer. It may contain malicious software or be part of a social-engineering attempt. Use only approved storage devices for school or work data, scan media according to your organization's procedure, and give found devices to IT or security instead of investigating their contents yourself.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-MFA-001",
+    "topic": "multi-factor authentication",
+    "title": "Protect multi-factor authentication",
+    "keywords": [
+      "mfa fatigue",
+      "mfa prompt",
+      "verification code",
+      "one time code",
+      "otp",
+      "authenticator",
+      "security key"
+    ],
+    "answer": "Never approve an MFA prompt or share a one-time code unless you initiated the sign-in yourself. Unexpected prompts can mean someone has your password and is trying to log in. Deny the request, change the affected password from the official site, and contact your IT or account provider if prompts continue. Prefer phishing-resistant MFA such as a security key when your service supports it.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERCRIME-001",
+    "topic": "cybercrime",
+    "title": "What is cybercrime?",
+    "keywords": [
+      "cybercrime",
+      "cyber crime",
+      "online crime",
+      "digital crime",
+      "computer crime"
+    ],
+    "answer": "Cybercrime is illegal activity involving computers, networks, digital devices, or online services. Examples include unauthorized access, identity theft, online fraud, phishing, ransomware, cyberstalking, data theft, and attacks against websites or systems. Cybercrime can target individuals, businesses, governments, or critical infrastructure.",
+    "source": "INTERPOL, Cybercrime",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERCRIMINAL-001",
+    "topic": "cybercriminals",
+    "title": "Who are cybercriminals?",
+    "keywords": [
+      "cybercriminal",
+      "hacker",
+      "attacker",
+      "threat actor",
+      "criminal hacker"
+    ],
+    "answer": "Cybercriminals are individuals or groups that use computers, networks, or digital technologies to commit illegal activities. They may include fraudsters, organized criminal groups, ransomware operators, credential thieves, malicious insiders, and other threat actors. Their goals may include financial gain, data theft, disruption, espionage, or extortion.",
+    "source": "CISA, Cyber Threats and Advisories",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERTHREAT-001",
+    "topic": "cyber threats",
+    "title": "What is a cyber threat?",
+    "keywords": [
+      "cyber threat",
+      "cybersecurity threat",
+      "digital threat",
+      "threat actor"
+    ],
+    "answer": "A cyber threat is a potential malicious activity that can compromise the confidentiality, integrity, or availability of information systems. Common threats include phishing, malware, ransomware, credential theft, denial-of-service attacks, exploitation of vulnerabilities, insider threats, and social engineering.",
+    "source": "CISA, Cybersecurity",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERTHREATS-001",
+    "topic": "types of cyber threats",
+    "title": "Common types of cyber threats",
+    "keywords": [
+      "types of cyber threats",
+      "cyber threats list",
+      "security threats"
+    ],
+    "answer": "Common cyber threats include phishing, malware, ransomware, spyware, credential attacks, social engineering, denial-of-service attacks, botnets, man-in-the-middle attacks, SQL injection, exploitation of software vulnerabilities, insider threats, supply-chain attacks, and data breaches.",
+    "source": "CISA, Cyber Threats and Advisories",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERATTACK-001",
+    "topic": "cyber attacks",
+    "title": "What is a cyber attack?",
+    "keywords": [
+      "cyber attack",
+      "cyberattack",
+      "computer attack",
+      "network attack"
+    ],
+    "answer": "A cyber attack is an intentional attempt to gain unauthorized access to systems or data, disrupt services, manipulate information, or cause other harm. Attackers may use stolen credentials, malicious software, social engineering, vulnerable applications, or network-based techniques.",
+    "source": "CISA, Cybersecurity",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERIMPACT-001",
+    "topic": "impact of cybercrime",
+    "title": "Impacts of cybercrime",
+    "keywords": [
+      "impact of cybercrime",
+      "effects of cybercrime",
+      "cybercrime consequences"
+    ],
+    "answer": "Cybercrime can cause financial loss, identity theft, privacy violations, loss of confidential information, service disruption, reputational damage, emotional distress, and recovery costs. For organizations, incidents can also interrupt operations and expose customers or employees to additional attacks.",
+    "source": "CISA, Cybersecurity",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERPREVENTION-001",
+    "topic": "cybercrime prevention",
+    "title": "Prevent cybercrime",
+    "keywords": [
+      "prevent cybercrime",
+      "cybercrime prevention",
+      "cyber safety",
+      "online safety"
+    ],
+    "answer": "Reduce cybercrime risk by using unique passwords and MFA, keeping software updated, avoiding suspicious links and attachments, backing up important data, using reputable security software, limiting unnecessary permissions, protecting personal information, and reporting suspicious activity.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-PHISHING-TYPES-001",
+    "topic": "types of phishing",
+    "title": "Types of phishing",
+    "keywords": [
+      "types of phishing",
+      "email phishing",
+      "spear phishing",
+      "whaling",
+      "smishing",
+      "vishing"
+    ],
+    "answer": "Common phishing types include email phishing, spear phishing, whaling, smishing through SMS or messaging services, vishing through voice calls, and clone phishing. They differ mainly in their delivery method, targeting, and level of personalization.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-SPEARPHISHING-001",
+    "topic": "spear phishing",
+    "title": "What is spear phishing?",
+    "keywords": [
+      "spear phishing",
+      "targeted phishing",
+      "personalized phishing"
+    ],
+    "answer": "Spear phishing is a targeted phishing attack directed at a specific person or organization. The attacker may use information about the target to make the message appear legitimate, such as referencing a real colleague, project, account, or transaction. Verify unusual requests independently before acting.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-WHALING-001",
+    "topic": "whaling",
+    "title": "What is whaling?",
+    "keywords": [
+      "whaling",
+      "executive phishing",
+      "CEO fraud",
+      "business email compromise"
+    ],
+    "answer": "Whaling is a targeted phishing attack aimed at senior executives or other high-value individuals. Attackers may impersonate executives or trusted organizations and request money, credentials, sensitive information, or urgent action.",
+    "source": "CISA, Phishing Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-SMISHING-001",
+    "topic": "smishing",
+    "title": "What is smishing?",
+    "keywords": [
+      "smishing",
+      "sms phishing",
+      "text phishing",
+      "phishing sms"
+    ],
+    "answer": "Smishing is phishing delivered through SMS or other text messaging services. Messages may contain malicious links, fake delivery notices, account warnings, or requests for verification codes. Do not open unexpected links or provide credentials or one-time codes in response to unsolicited messages.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-VISHING-001",
+    "topic": "vishing",
+    "title": "What is vishing?",
+    "keywords": [
+      "vishing",
+      "voice phishing",
+      "phone scam",
+      "call phishing"
+    ],
+    "answer": "Vishing is phishing conducted through voice calls or voice messages. Attackers may impersonate banks, government agencies, technical support staff, or company employees. Never disclose passwords, OTPs, or other sensitive information simply because a caller claims to represent a trusted organization.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-MALWARE-002",
+    "topic": "malware definition",
+    "title": "What is malware?",
+    "keywords": [
+      "malware",
+      "malicious software",
+      "malicious program"
+    ],
+    "answer": "Malware is software intentionally designed to perform harmful or unauthorized actions on a computer, device, or network. Depending on its type, malware may steal information, damage files, monitor activity, provide unauthorized access, encrypt data, or use a device as part of a larger attack.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-MALWARE-TYPES-001",
+    "topic": "types of malware",
+    "title": "Types of malware",
+    "keywords": [
+      "types of malware",
+      "malware types",
+      "virus trojan worm spyware ransomware"
+    ],
+    "answer": "Major malware categories include viruses, worms, trojans, ransomware, spyware, keyloggers, rootkits, adware, bot malware, and remote access malware. Some malware can combine several capabilities rather than fitting into only one category.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-VIRUS-001",
+    "topic": "computer virus",
+    "title": "What is a computer virus?",
+    "keywords": [
+      "virus",
+      "computer virus",
+      "file virus",
+      "virus infection"
+    ],
+    "answer": "A computer virus is malicious code that attaches itself to a legitimate file or program and can replicate when the infected program is executed. Viruses may modify, damage, or delete data and can spread when infected files are shared or executed.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-WORM-001",
+    "topic": "computer worm",
+    "title": "What is a computer worm?",
+    "keywords": [
+      "worm",
+      "computer worm",
+      "network worm",
+      "self replicating malware"
+    ],
+    "answer": "A computer worm is malware that can replicate and spread between systems without requiring a user to manually execute an infected file. Worms may exploit vulnerabilities or weak configurations in networks and can consume system or network resources.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-TROJAN-001",
+    "topic": "trojan",
+    "title": "What is a trojan?",
+    "keywords": [
+      "trojan",
+      "trojan horse",
+      "trojan malware"
+    ],
+    "answer": "A trojan is malicious software that disguises itself as legitimate or useful software. Once installed, it may steal information, download additional malware, provide unauthorized access, or perform other malicious actions.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-SPYWARE-001",
+    "topic": "spyware",
+    "title": "What is spyware?",
+    "keywords": [
+      "spyware",
+      "spying malware",
+      "monitoring malware"
+    ],
+    "answer": "Spyware is malware designed to monitor or collect information about a user's activities without appropriate authorization. It may collect browsing information, credentials, personal information, or other sensitive data.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-KEYLOGGER-001",
+    "topic": "keylogger",
+    "title": "What is a keylogger?",
+    "keywords": [
+      "keylogger",
+      "keystroke logger",
+      "keyboard logger",
+      "keylogging"
+    ],
+    "answer": "A keylogger is software or hardware that records keyboard input. Malicious keyloggers may be used to steal passwords, messages, financial information, or other sensitive data. Reduce the risk by keeping devices updated, using security software, avoiding untrusted applications, and enabling MFA.",
+    "source": "CISA, Malware and Cybersecurity Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-RAT-001",
+    "topic": "remote access trojan",
+    "title": "What is a Remote Access Trojan?",
+    "keywords": [
+      "RAT",
+      "remote access trojan",
+      "remote access malware"
+    ],
+    "answer": "A Remote Access Trojan is malware that can provide an attacker with unauthorized remote access to a compromised device. Depending on its capabilities, it may allow monitoring, file access, command execution, or credential theft.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-ROOTKIT-001",
+    "topic": "rootkit",
+    "title": "What is a rootkit?",
+    "keywords": [
+      "rootkit",
+      "root kit",
+      "privilege malware"
+    ],
+    "answer": "A rootkit is a collection of malicious techniques or software designed to maintain unauthorized privileged access while attempting to hide its presence. Rootkits can operate at different system levels and can be difficult to detect using basic security tools.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-ADWARE-001",
+    "topic": "adware",
+    "title": "What is adware?",
+    "keywords": [
+      "adware",
+      "advertising malware",
+      "malicious advertisements"
+    ],
+    "answer": "Adware is software that displays unwanted advertisements. Some adware is merely intrusive, while malicious variants may track users, redirect browsers, install additional unwanted software, or expose users to malicious content.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-MALWARE-PREVENTION-001",
+    "topic": "malware prevention",
+    "title": "Prevent malware infections",
+    "keywords": [
+      "prevent malware",
+      "malware precautions",
+      "malware protection"
+    ],
+    "answer": "Prevent malware by keeping operating systems and applications updated, downloading software from trusted sources, avoiding suspicious attachments and links, using reputable security software, maintaining backups, limiting administrative privileges, and avoiding pirated or unknown software.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-ANTIVIRUS-001",
+    "topic": "antivirus",
+    "title": "What is antivirus software?",
+    "keywords": [
+      "antivirus",
+      "virus protection",
+      "anti virus",
+      "security software"
+    ],
+    "answer": "Antivirus software detects, blocks, quarantines, or removes certain malicious software. Modern antivirus products may use signatures, behavioral analysis, reputation systems, machine learning, and other techniques. Antivirus is an important security layer but cannot replace updates, safe behavior, backups, and other controls.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-ANTIMALWARE-001",
+    "topic": "antimalware",
+    "title": "What is antimalware?",
+    "keywords": [
+      "antimalware",
+      "anti malware",
+      "malware protection",
+      "malware scanner"
+    ],
+    "answer": "Antimalware refers broadly to security software designed to detect and protect against multiple forms of malicious software, including viruses, trojans, spyware, ransomware, and other malware. Antivirus is often considered one component of broader antimalware protection.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-ANTIVIRUS-VS-ANTIMALWARE-001",
+    "topic": "antivirus vs antimalware",
+    "title": "Antivirus vs antimalware",
+    "keywords": [
+      "antivirus vs antimalware",
+      "difference antivirus antimalware"
+    ],
+    "answer": "Antivirus traditionally refers to protection focused on computer viruses, while antimalware is a broader term covering many types of malicious software. In modern security products, the terms are often used interchangeably because products commonly protect against multiple malware categories.",
+    "source": "CISA, Malware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-BOTNET-001",
+    "topic": "botnets",
+    "title": "What is a botnet?",
+    "keywords": [
+      "botnet",
+      "bot network",
+      "zombie computer",
+      "bot"
+    ],
+    "answer": "A botnet is a group of compromised devices controlled by an attacker or criminal infrastructure. Botnets can be used for activities such as distributed denial-of-service attacks, spam distribution, credential attacks, or spreading malware.",
+    "source": "CISA, Cyber Threats and Advisories",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-BOTNET-PREVENTION-001",
+    "topic": "botnet prevention",
+    "title": "Prevent botnet infections",
+    "keywords": [
+      "prevent botnet",
+      "botnet protection",
+      "botnet infection"
+    ],
+    "answer": "Reduce botnet risk by keeping devices and routers updated, changing default passwords, using strong unique credentials, enabling MFA where available, disabling unnecessary services, installing security updates, and monitoring for unusual network activity.",
+    "source": "CISA, Cybersecurity",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-DDOS-001",
+    "topic": "denial of service",
+    "title": "What is a denial-of-service attack?",
+    "keywords": [
+      "dos",
+      "denial of service",
+      "DoS attack",
+      "service disruption"
+    ],
+    "answer": "A denial-of-service attack attempts to make a system, website, or network service unavailable to legitimate users by overwhelming or exhausting its resources. A distributed denial-of-service attack uses many systems or devices to generate the traffic or requests.",
+    "source": "CISA, DDoS Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-DDoS-002",
+    "topic": "distributed denial of service",
+    "title": "What is DDoS?",
+    "keywords": [
+      "ddos",
+      "distributed denial of service",
+      "DDoS attack"
+    ],
+    "answer": "DDoS stands for Distributed Denial-of-Service. It involves traffic or requests originating from multiple systems or devices and directed at a target service. DDoS attacks can cause slowdowns or service outages.",
+    "source": "CISA, DDoS Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-SQLI-001",
+    "topic": "sql injection",
+    "title": "What is SQL injection?",
+    "keywords": [
+      "sql injection",
+      "sqli",
+      "database attack",
+      "sql attack"
+    ],
+    "answer": "SQL injection is a web application vulnerability in which untrusted input is improperly incorporated into database queries. An attacker may manipulate the application's database operations, potentially accessing, modifying, or deleting data. Parameterized queries and prepared statements are important defenses.",
+    "source": "OWASP, SQL Injection",
+    "source_url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "KB-SQLI-PREVENTION-001",
+    "topic": "sql injection prevention",
+    "title": "Prevent SQL injection",
+    "keywords": [
+      "prevent sql injection",
+      "sql injection prevention",
+      "prepared statements",
+      "parameterized queries"
+    ],
+    "answer": "Prevent SQL injection by using parameterized queries or prepared statements, avoiding dynamically constructed SQL with untrusted input, applying least-privilege database accounts, validating input where appropriate, and performing security testing.",
+    "source": "OWASP, SQL Injection Prevention",
+    "source_url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "KB-XSS-001",
+    "topic": "cross site scripting",
+    "title": "What is cross-site scripting?",
+    "keywords": [
+      "xss",
+      "cross site scripting",
+      "web vulnerability",
+      "script injection"
+    ],
+    "answer": "Cross-site scripting, or XSS, occurs when an application allows untrusted content to be interpreted as executable script in a user's browser. Depending on the vulnerability, attackers may manipulate page content, steal accessible session information, or perform actions as the victim.",
+    "source": "OWASP, Cross Site Scripting",
+    "source_url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "KB-XSS-PREVENTION-001",
+    "topic": "xss prevention",
+    "title": "Prevent cross-site scripting",
+    "keywords": [
+      "prevent xss",
+      "xss prevention",
+      "output encoding",
+      "content security policy"
+    ],
+    "answer": "Reduce XSS risk through context-aware output encoding, safe templating, appropriate input handling, secure frameworks, Content Security Policy where appropriate, and avoiding unsafe handling of HTML or script content.",
+    "source": "OWASP, Cross Site Scripting Prevention",
+    "source_url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "KB-CSRF-001",
+    "topic": "csrf",
+    "title": "What is CSRF?",
+    "keywords": [
+      "csrf",
+      "cross site request forgery",
+      "request forgery"
+    ],
+    "answer": "Cross-Site Request Forgery is an attack in which a victim's authenticated browser is tricked into sending an unintended request to a website. Applications can reduce CSRF risk with anti-CSRF tokens, appropriate cookie settings, origin validation, and other framework-supported protections.",
+    "source": "OWASP, Cross-Site Request Forgery",
+    "source_url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "KB-BROKEN-AUTH-001",
+    "topic": "authentication vulnerabilities",
+    "title": "Common authentication weaknesses",
+    "keywords": [
+      "authentication vulnerability",
+      "weak authentication",
+      "login security",
+      "credential attack"
+    ],
+    "answer": "Authentication weaknesses can include weak passwords, credential reuse, missing MFA, insecure password recovery, poor session handling, and inadequate protection against automated login attempts. Strong authentication, MFA, rate limiting, secure session management, and appropriate monitoring reduce these risks.",
+    "source": "OWASP, Authentication",
+    "source_url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "KB-BRUTEFORCE-001",
+    "topic": "brute force attacks",
+    "title": "What is a brute-force attack?",
+    "keywords": [
+      "brute force",
+      "password attack",
+      "credential attack",
+      "password guessing"
+    ],
+    "answer": "A brute-force attack attempts to gain access by trying many possible passwords, credentials, or authentication combinations. Defenses include strong unique passwords, MFA, rate limiting, account protections, monitoring, and blocking suspicious authentication activity.",
+    "source": "CISA, Cybersecurity",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CREDENTIALSTUFFING-001",
+    "topic": "credential stuffing",
+    "title": "What is credential stuffing?",
+    "keywords": [
+      "credential stuffing",
+      "stolen passwords",
+      "password reuse",
+      "account takeover"
+    ],
+    "answer": "Credential stuffing is an automated attack that uses usernames and passwords stolen from one service to attempt access to other services. It succeeds mainly because people reuse passwords. Unique passwords and MFA significantly reduce this risk.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-MITM-001",
+    "topic": "man in the middle",
+    "title": "What is a man-in-the-middle attack?",
+    "keywords": [
+      "mitm",
+      "man in the middle",
+      "network interception",
+      "communication interception"
+    ],
+    "answer": "A man-in-the-middle attack occurs when an attacker positions themselves between two communicating parties or systems and intercepts or potentially modifies communication. Encryption, secure protocols, certificate validation, and trusted networks help reduce the risk.",
+    "source": "CISA, Cybersecurity",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-SESSIONHIJACK-001",
+    "topic": "session hijacking",
+    "title": "What is session hijacking?",
+    "keywords": [
+      "session hijacking",
+      "session theft",
+      "stolen session cookie",
+      "cookie theft"
+    ],
+    "answer": "Session hijacking occurs when an attacker obtains or abuses a valid authenticated session, potentially allowing access without knowing the user's password. Secure cookies, HTTPS, session expiration, reauthentication for sensitive actions, and protection against cross-site scripting can reduce the risk.",
+    "source": "OWASP, Session Management",
+    "source_url": "https://owasp.org/www-project-top-ten/"
+  },
+  {
+    "id": "KB-SOCIALENGINEERING-002",
+    "topic": "social engineering",
+    "title": "Common social engineering techniques",
+    "keywords": [
+      "social engineering techniques",
+      "impersonation",
+      "pretexting",
+      "baiting",
+      "tailgating"
+    ],
+    "answer": "Social engineering manipulates people rather than directly attacking technology. Common techniques include phishing, pretexting, impersonation, baiting, quid pro quo schemes, and tailgating. Awareness, independent verification, access controls, and security procedures help reduce the risk.",
+    "source": "CISA, Social Engineering",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-INSIDER-THREAT-001",
+    "topic": "insider threats",
+    "title": "What is an insider threat?",
+    "keywords": [
+      "insider threat",
+      "malicious insider",
+      "employee threat",
+      "trusted user"
+    ],
+    "answer": "An insider threat occurs when someone with authorized access intentionally or unintentionally causes harm to an organization's systems, data, or operations. Controls include least privilege, access reviews, monitoring, separation of duties, security awareness, and appropriate incident reporting.",
+    "source": "CISA, Insider Threat",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-DATA-BREACH-002",
+    "topic": "data breaches",
+    "title": "What is a data breach?",
+    "keywords": [
+      "data breach",
+      "information breach",
+      "security breach",
+      "data leak"
+    ],
+    "answer": "A data breach is an incident in which sensitive, confidential, or protected information is accessed, disclosed, altered, or obtained without authorization. Breached information may include passwords, personal information, financial information, or organizational data.",
+    "source": "FTC, Data Breach Guidance",
+    "source_url": "https://consumer.ftc.gov/"
+  },
+  {
+    "id": "KB-IDENTITY-THEFT-001",
+    "topic": "identity theft",
+    "title": "What is identity theft?",
+    "keywords": [
+      "identity theft",
+      "identity fraud",
+      "personal information theft",
+      "stolen identity"
+    ],
+    "answer": "Identity theft occurs when someone uses another person's personal information without authorization, often to commit fraud or obtain services. Protect personal information, use strong authentication, monitor important accounts, and report suspected misuse promptly.",
+    "source": "FTC, Identity Theft",
+    "source_url": "https://consumer.ftc.gov/"
+  },
+  {
+    "id": "KB-ONLINE-FRAUD-001",
+    "topic": "online fraud",
+    "title": "Common examples of online fraud",
+    "keywords": [
+      "online fraud",
+      "internet fraud",
+      "digital fraud",
+      "online scam"
+    ],
+    "answer": "Examples of online fraud include fake shopping websites, investment scams, romance scams, impersonation scams, payment fraud, job scams, fake technical-support calls, phishing, and fraudulent account-recovery requests.",
+    "source": "FTC, How To Avoid a Scam",
+    "source_url": "https://consumer.ftc.gov/"
+  },
+  {
+    "id": "KB-RANSOMWARE-TYPES-001",
+    "topic": "ransomware types",
+    "title": "Types of ransomware",
+    "keywords": [
+      "ransomware types",
+      "crypto ransomware",
+      "locker ransomware",
+      "double extortion"
+    ],
+    "answer": "Ransomware can take different forms. File-encrypting ransomware encrypts files, while locker ransomware may prevent access to a device or system. Some modern operations also use data theft and threaten disclosure in addition to encryption.",
+    "source": "CISA, StopRansomware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-RANSOMWARE-PRECAUTIONS-001",
+    "topic": "ransomware precautions",
+    "title": "Precautions against ransomware",
+    "keywords": [
+      "ransomware prevention",
+      "ransomware precautions",
+      "protect against ransomware"
+    ],
+    "answer": "Maintain tested backups that are isolated from ordinary network access, patch systems promptly, use least privilege, enable appropriate security controls, train users to recognize phishing, and monitor for suspicious activity. If ransomware is suspected, isolate affected systems and contact the appropriate incident-response team.",
+    "source": "CISA, StopRansomware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERHYGIENE-001",
+    "topic": "cyber hygiene",
+    "title": "What is cyber hygiene?",
+    "keywords": [
+      "cyber hygiene",
+      "security hygiene",
+      "digital hygiene",
+      "cyber safety practices"
+    ],
+    "answer": "Cyber hygiene means routine practices that reduce cybersecurity risk. Examples include installing updates, using unique passwords, enabling MFA, maintaining backups, reviewing permissions, securing devices, avoiding suspicious links, and monitoring important accounts.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-BACKUP-001",
+    "topic": "data backup",
+    "title": "Why are backups important?",
+    "keywords": [
+      "backup",
+      "data backup",
+      "offline backup",
+      "backup security",
+      "restore"
+    ],
+    "answer": "Backups provide a way to restore important information after accidental deletion, hardware failure, malware, ransomware, or other incidents. Important backups should be protected from unauthorized access and ransomware and should be tested periodically to verify that restoration works.",
+    "source": "CISA, StopRansomware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-LEASTPRIVILEGE-001",
+    "topic": "least privilege",
+    "title": "What is least privilege?",
+    "keywords": [
+      "least privilege",
+      "minimum privilege",
+      "access control",
+      "user permissions"
+    ],
+    "answer": "Least privilege means giving users, applications, and systems only the access they need to perform their tasks. It limits the damage that can result if an account or application is compromised.",
+    "source": "CISA, Cybersecurity Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERLAW-001",
+    "topic": "cyber laws",
+    "title": "What are cyber laws?",
+    "keywords": [
+      "cyber law",
+      "cyber laws",
+      "internet law",
+      "computer law",
+      "digital law"
+    ],
+    "answer": "Cyber laws are laws and regulations governing activities involving computers, digital systems, networks, electronic records, online services, privacy, and cybercrime. They may define offenses, penalties, responsibilities, data protection requirements, electronic transactions, and procedures for handling cyber incidents.",
+    "source": "Ministry of Electronics and Information Technology, Government of India",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies"
+  },
+  {
+    "id": "KB-ITACT-001",
+    "topic": "Information Technology Act",
+    "title": "Information Technology Act, 2000",
+    "keywords": [
+      "IT Act",
+      "Information Technology Act 2000",
+      "Indian cyber law",
+      "IT Act India"
+    ],
+    "answer": "The Information Technology Act, 2000 is a major Indian law dealing with electronic records, electronic signatures, computer-related offenses, intermediary-related matters, and aspects of cybersecurity. It has been amended over time, including through the Information Technology Amendment Act, 2008 and later amendments.",
+    "source": "Ministry of Electronics and Information Technology, Government of India",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies"
+  },
+  {
+    "id": "KB-ITACT-43-001",
+    "topic": "IT Act Section 43",
+    "title": "Section 43 of the IT Act",
+    "keywords": [
+      "section 43 IT Act",
+      "unauthorized access",
+      "computer damage",
+      "computer system damage"
+    ],
+    "answer": "Section 43 of the Information Technology Act addresses certain unauthorized acts involving computer systems, networks, or data, including actions such as unauthorized access, downloading or copying data, introducing contaminants, disrupting systems, or denying access. The exact legal consequences depend on the facts and applicable provisions.",
+    "source": "Information Technology Act, 2000, MeitY",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies/information-technology-act-2000-2-YjMwETMtQWa?pageTitle=Information-Technology-Act-2000"
+  },
+  {
+    "id": "KB-ITACT-66-001",
+    "topic": "IT Act Section 66",
+    "title": "Section 66 of the IT Act",
+    "keywords": [
+      "section 66 IT Act",
+      "computer related offences",
+      "computer offense India"
+    ],
+    "answer": "Section 66 deals with computer-related offenses when acts described under Section 43 are done dishonestly or fraudulently. It forms an important part of India's legal framework for certain computer-related criminal conduct.",
+    "source": "Information Technology Act, 2000, MeitY",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies/information-technology-act-2000-2-YjMwETMtQWa?pageTitle=Information-Technology-Act-2000"
+  },
+  {
+    "id": "KB-ITACT-66C-001",
+    "topic": "IT Act Section 66C",
+    "title": "Section 66C - identity theft",
+    "keywords": [
+      "section 66C",
+      "identity theft India",
+      "IT Act identity theft"
+    ],
+    "answer": "Section 66C of the Information Technology Act addresses identity theft involving fraudulent or dishonest use of another person's electronic signature, password, or other unique identification feature.",
+    "source": "Information Technology Act, 2000, MeitY",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies/information-technology-act-2000-2-YjMwETMtQWa?pageTitle=Information-Technology-Act-2000"
+  },
+  {
+    "id": "KB-ITACT-66D-001",
+    "topic": "IT Act Section 66D",
+    "title": "Section 66D - cheating by personation",
+    "keywords": [
+      "section 66D",
+      "online impersonation",
+      "cheating by personation",
+      "IT Act fraud"
+    ],
+    "answer": "Section 66D addresses cheating by personation using a computer resource or communication device. It can apply to certain forms of online impersonation and fraud carried out through digital systems.",
+    "source": "Information Technology Act, 2000, MeitY",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies/information-technology-act-2000-2-YjMwETMtQWa?pageTitle=Information-Technology-Act-2000"
+  },
+  {
+    "id": "KB-ITACT-66E-001",
+    "topic": "IT Act Section 66E",
+    "title": "Section 66E - privacy violation",
+    "keywords": [
+      "section 66E",
+      "privacy violation",
+      "private images",
+      "IT Act privacy"
+    ],
+    "answer": "Section 66E of the Information Technology Act addresses violation of privacy involving capturing, publishing, or transmitting images of a private area of a person without consent under the circumstances specified by the law.",
+    "source": "Information Technology Act, 2000, MeitY",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies/information-technology-act-2000-2-YjMwETMtQWa?pageTitle=Information-Technology-Act-2000"
+  },
+  {
+    "id": "KB-ITACT-67-001",
+    "topic": "IT Act Section 67",
+    "title": "Section 67 - obscene electronic material",
+    "keywords": [
+      "section 67",
+      "IT Act section 67",
+      "obscene electronic material"
+    ],
+    "answer": "Section 67 addresses publication or transmission of material that is obscene in electronic form, subject to the definitions and conditions in the law. Related provisions address more specific categories of prohibited electronic content.",
+    "source": "Information Technology Act, 2000, MeitY",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies/information-technology-act-2000-2-YjMwETMtQWa?pageTitle=Information-Technology-Act-2000"
+  },
+  {
+    "id": "KB-ITACT-70B-001",
+    "topic": "CERT-In",
+    "title": "Role of CERT-In",
+    "keywords": [
+      "CERT-In",
+      "Indian Computer Emergency Response Team",
+      "cyber incident response India"
+    ],
+    "answer": "CERT-In is India's national agency for performing specified cybersecurity functions under Section 70B of the Information Technology Act. Its functions include collecting and analyzing cyber incident information, issuing alerts and advisories, coordinating incident response, and providing security guidance.",
+    "source": "CERT-In, Government of India",
+    "source_url": "https://www.cert-in.org.in/"
+  },
+  {
+    "id": "KB-CERTIN-DIRECTIONS-001",
+    "topic": "CERT-In directions",
+    "title": "CERT-In Cyber Security Directions",
+    "keywords": [
+      "CERT-In directions",
+      "cyber security directions 2022",
+      "section 70B directions"
+    ],
+    "answer": "CERT-In issued Cyber Security Directions on 28 April 2022 under Section 70B of the Information Technology Act. The directions address information security practices, prevention, response, and reporting of specified cyber incidents for applicable organizations and service providers.",
+    "source": "CERT-In, Cyber Security Directions under Section 70B",
+    "source_url": "https://www.cert-in.org.in/"
+  },
+  {
+    "id": "KB-DPDP-001",
+    "topic": "Digital Personal Data Protection Act",
+    "title": "Digital Personal Data Protection Act, 2023",
+    "keywords": [
+      "DPDP Act",
+      "Digital Personal Data Protection Act",
+      "data protection India",
+      "personal data India"
+    ],
+    "answer": "The Digital Personal Data Protection Act, 2023 establishes an Indian legal framework for processing digital personal data and sets out obligations and rights related to digital personal data. Organizations handling personal data should consider the Act and applicable rules and requirements.",
+    "source": "Ministry of Electronics and Information Technology, Government of India",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies"
+  },
+  {
+    "id": "KB-ITRULES-2021-001",
+    "topic": "IT Rules 2021",
+    "title": "Information Technology Rules, 2021",
+    "keywords": [
+      "IT Rules 2021",
+      "Intermediary Guidelines",
+      "Digital Media Ethics Code",
+      "intermediary rules"
+    ],
+    "answer": "The Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 establish requirements applicable to intermediaries and certain digital media entities. They address areas such as due diligence, grievance mechanisms, and other platform-related obligations.",
+    "source": "Ministry of Electronics and Information Technology, Government of India",
+    "source_url": "https://www.meity.gov.in/documents/act-and-policies"
+  },
+  {
+    "id": "KB-GDPR-001",
+    "topic": "GDPR",
+    "title": "What is GDPR?",
+    "keywords": [
+      "GDPR",
+      "General Data Protection Regulation",
+      "EU privacy law",
+      "data protection"
+    ],
+    "answer": "The General Data Protection Regulation is a European Union data protection framework governing the processing of personal data within its scope. It establishes requirements concerning personal data processing, individual rights, organizational responsibilities, and data protection.",
+    "source": "European Commission, GDPR",
+    "source_url": "https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en"
+  },
+  {
+    "id": "KB-CFAA-001",
+    "topic": "Computer Fraud and Abuse Act",
+    "title": "What is the CFAA?",
+    "keywords": [
+      "CFAA",
+      "Computer Fraud and Abuse Act",
+      "US cyber law",
+      "computer crime law"
+    ],
+    "answer": "The Computer Fraud and Abuse Act is a United States federal law containing provisions addressing certain unauthorized access to computers and related computer crimes. Its application depends on the facts and applicable U.S. law.",
+    "source": "U.S. Department of Justice",
+    "source_url": "https://www.justice.gov/jm/jm-9-48000-computer-fraud"
+  },
+  {
+    "id": "KB-BUDAPEST-001",
+    "topic": "Budapest Convention",
+    "title": "What is the Budapest Convention?",
+    "keywords": [
+      "Budapest Convention",
+      "Convention on Cybercrime",
+      "international cybercrime law"
+    ],
+    "answer": "The Budapest Convention on Cybercrime is an international treaty developed under the Council of Europe that provides a framework for countries to cooperate on cybercrime investigations, electronic evidence, and related criminal justice matters.",
+    "source": "Council of Europe, Budapest Convention",
+    "source_url": "https://www.coe.int/en/web/cybercrime/the-budapest-convention"
+  },
+  {
+    "id": "KB-CYBERCRIME-EXAMPLE-001",
+    "topic": "phishing example",
+    "title": "Simple example of phishing crime",
+    "keywords": [
+      "phishing example",
+      "cybercrime example",
+      "fake bank email"
+    ],
+    "answer": "Example: A criminal sends a fake bank message saying that an account will be blocked unless the user clicks a link and signs in. The link leads to a fake website that collects the victim's credentials. This is an example of phishing and credential theft.",
+    "source": "CISA, Phishing Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERCRIME-EXAMPLE-002",
+    "topic": "ransomware example",
+    "title": "Simple example of ransomware",
+    "keywords": [
+      "ransomware example",
+      "cybercrime example",
+      "encrypted files"
+    ],
+    "answer": "Example: An employee opens a malicious attachment. Malware executes and encrypts files accessible to the user. The attacker then demands payment for a decryption key. This is an example of ransomware.",
+    "source": "CISA, StopRansomware",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CYBERCRIME-EXAMPLE-003",
+    "topic": "identity theft example",
+    "title": "Simple example of identity theft",
+    "keywords": [
+      "identity theft example",
+      "stolen credentials example",
+      "account takeover"
+    ],
+    "answer": "Example: A criminal obtains someone's username, password, and personal information through a phishing attack and uses them to access the victim's account or impersonate the victim. This can constitute identity theft or account takeover depending on the conduct and applicable law.",
+    "source": "FTC, Identity Theft Guidance",
+    "source_url": "https://consumer.ftc.gov/"
+  },
+  {
+    "id": "KB-CYBERCRIME-EXAMPLE-004",
+    "topic": "online shopping fraud example",
+    "title": "Simple example of online shopping fraud",
+    "keywords": [
+      "shopping scam",
+      "online shopping fraud",
+      "fake website",
+      "ecommerce scam"
+    ],
+    "answer": "Example: A fake shopping website advertises a popular product at an unusually low price, collects payment and personal information, and never delivers the product. This is an example of online shopping fraud.",
+    "source": "FTC, Online Shopping Scams",
+    "source_url": "https://consumer.ftc.gov/"
+  },
+  {
+    "id": "KB-CYBERCRIME-EXAMPLE-005",
+    "topic": "account takeover example",
+    "title": "Simple example of account takeover",
+    "keywords": [
+      "account takeover",
+      "ATO",
+      "hacked account",
+      "stolen account"
+    ],
+    "answer": "Example: An attacker obtains reused credentials from a previous data breach and uses them to log into another service. After gaining access, the attacker changes the recovery information and locks the legitimate user out. This is an example of account takeover.",
+    "source": "CISA, Credential Security Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-PRIVACY-001",
+    "topic": "online privacy",
+    "title": "Protect personal information online",
+    "keywords": [
+      "online privacy",
+      "personal information",
+      "privacy protection",
+      "data privacy"
+    ],
+    "answer": "Limit the personal information shared online, review privacy and application permissions, use unique passwords and MFA, avoid entering sensitive information into suspicious websites, and be cautious about information shared publicly on social media.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-APP-PERMISSIONS-001",
+    "topic": "application permissions",
+    "title": "Manage application permissions",
+    "keywords": [
+      "app permissions",
+      "application permissions",
+      "privacy permissions",
+      "mobile security"
+    ],
+    "answer": "Review application permissions and provide only the access an application genuinely needs. Remove unnecessary permissions and uninstall applications that are no longer required. Be especially cautious with permissions involving contacts, messages, location, microphone, camera, accessibility, or device administration.",
+    "source": "CISA, Mobile Device Security Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-DEVICE-SECURITY-001",
+    "topic": "device security",
+    "title": "Basic device security",
+    "keywords": [
+      "device security",
+      "computer security",
+      "phone security",
+      "laptop security"
+    ],
+    "answer": "Protect devices with screen locks, automatic updates, reputable security software, encryption where appropriate, backups, and strong authentication. Avoid installing software from untrusted sources and do not disable security controls simply to run unknown software.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-EMAIL-SECURITY-001",
+    "topic": "email security",
+    "title": "Email security precautions",
+    "keywords": [
+      "email security",
+      "secure email",
+      "email safety",
+      "malicious attachment"
+    ],
+    "answer": "Treat unexpected attachments and links cautiously, verify unusual requests through a separate channel, inspect the sender and domain, avoid entering credentials through message links, and report suspicious messages according to your organization's process.",
+    "source": "CISA, Phishing Guidance",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-SUPPLYCHAIN-001",
+    "topic": "supply chain attacks",
+    "title": "What is a supply-chain attack?",
+    "keywords": [
+      "supply chain attack",
+      "software supply chain",
+      "third party attack",
+      "vendor compromise"
+    ],
+    "answer": "A supply-chain attack compromises software, services, vendors, dependencies, or other trusted components so that attackers can reach downstream users or organizations. Organizations can reduce risk through vendor assessment, dependency management, software integrity checks, access controls, monitoring, and timely patching.",
+    "source": "CISA, Software Supply Chain Security",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-ZERODAY-001",
+    "topic": "zero day vulnerability",
+    "title": "What is a zero-day vulnerability?",
+    "keywords": [
+      "zero day",
+      "zero-day",
+      "unknown vulnerability",
+      "zero day exploit"
+    ],
+    "answer": "A zero-day vulnerability is a security flaw for which a patch or effective mitigation may not yet be available when it is being exploited or publicly disclosed. Organizations reduce exposure through layered defenses, monitoring, vulnerability management, and vendor security updates when available.",
+    "source": "CISA, Vulnerability Management",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-VULNERABILITY-001",
+    "topic": "cybersecurity vulnerabilities",
+    "title": "What is a vulnerability?",
+    "keywords": [
+      "vulnerability",
+      "security vulnerability",
+      "software weakness",
+      "cyber vulnerability"
+    ],
+    "answer": "A vulnerability is a weakness in software, hardware, configuration, process, or human practice that could be exploited to compromise security. Vulnerability management involves identifying, assessing, prioritizing, mitigating, and monitoring weaknesses.",
+    "source": "CISA, Vulnerability Management",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-PATCHING-001",
+    "topic": "patch management",
+    "title": "Why is patch management important?",
+    "keywords": [
+      "patch management",
+      "security patch",
+      "patching",
+      "software patch"
+    ],
+    "answer": "Patch management reduces exposure to known security vulnerabilities by applying vendor updates and security fixes. Organizations should prioritize important vulnerabilities, test updates appropriately, maintain an inventory of systems, and verify that patches were successfully applied.",
+    "source": "CISA, Vulnerability Management",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-INCIDENT-RESPONSE-001",
+    "topic": "incident response",
+    "title": "What is incident response?",
+    "keywords": [
+      "incident response",
+      "cyber incident response",
+      "security incident",
+      "incident handling"
+    ],
+    "answer": "Incident response is the organized process of detecting, analyzing, containing, eradicating, and recovering from cybersecurity incidents. It also includes documenting the incident, preserving evidence where appropriate, communicating with relevant stakeholders, and improving defenses after the incident.",
+    "source": "CERT-In, Cybersecurity Guidance",
+    "source_url": "https://www.cert-in.org.in/"
+  },
+  {
+    "id": "KB-CYBER-REPORTING-001",
+    "topic": "report cybercrime",
+    "title": "How should cybercrime be reported?",
+    "keywords": [
+      "report cybercrime",
+      "cybercrime complaint",
+      "online cybercrime report",
+      "cyber complaint India"
+    ],
+    "answer": "Preserve relevant evidence such as messages, emails, transaction details, URLs, screenshots, and timestamps. Report the incident through the appropriate platform, organization, financial institution, law-enforcement agency, or official cybercrime reporting mechanism. Do not delete evidence before reporting when it may be useful for investigation.",
+    "source": "Government of India, Cybercrime Reporting Guidance",
+    "source_url": "https://cybercrime.gov.in/"
+  },
+  {
+    "id": "KB-EMAIL-PHISHING-001",
+    "topic": "email phishing",
+    "title": "Recognize email phishing",
+    "keywords": [
+      "email phishing",
+      "phishing email",
+      "fake email",
+      "suspicious email"
+    ],
+    "answer": "Email phishing uses a deceptive email to pressure a person into opening a link or attachment, sharing information, or sending money. Check the sender and domain, be cautious of urgent requests, and verify unexpected messages through a known contact method instead of replying or using the message link.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/avoiding-social-engineering-and-phishing-attacks"
+  },
+  {
+    "id": "KB-CLONE-PHISHING-001",
+    "topic": "clone phishing",
+    "title": "What is clone phishing?",
+    "keywords": [
+      "clone phishing",
+      "copied email",
+      "resend phishing",
+      "duplicate phishing"
+    ],
+    "answer": "Clone phishing copies a real-looking message and changes a link, attachment, or reply address so it leads to an attacker. A message can look familiar and still be unsafe. Open the known official site or contact the sender through a trusted channel before acting on a resent or replacement message.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/avoiding-social-engineering-and-phishing-attacks"
+  },
+  {
+    "id": "KB-IMPERSONATION-001",
+    "topic": "impersonation",
+    "title": "Recognize impersonation scams",
+    "keywords": [
+      "impersonation",
+      "impersonation scam",
+      "fake identity",
+      "pretending to be"
+    ],
+    "answer": "Impersonation is when a scammer pretends to be a trusted person or organization, such as a bank, delivery company, government office, teacher, or colleague. Do not rely only on a name, logo, or caller ID. Verify the request using contact details you find independently.",
+    "source": "FTC, How To Avoid a Scam",
+    "source_url": "https://consumer.ftc.gov/articles/how-avoid-scam"
+  },
+  {
+    "id": "KB-PRETEXTING-001",
+    "topic": "pretexting",
+    "title": "What is pretexting?",
+    "keywords": [
+      "pretexting",
+      "pretext",
+      "social engineering story",
+      "fake reason"
+    ],
+    "answer": "Pretexting is a social-engineering tactic where someone invents a believable story or role to obtain information or access. For example, a caller may claim to need your details to fix an account. Share information only after independently verifying both the person and the reason for the request.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/avoiding-social-engineering-and-phishing-attacks"
+  },
+  {
+    "id": "KB-BAITING-001",
+    "topic": "baiting",
+    "title": "What is baiting?",
+    "keywords": [
+      "baiting",
+      "social engineering bait",
+      "free download scam",
+      "unknown usb"
+    ],
+    "answer": "Baiting offers something tempting, such as a free download, prize, or found USB drive, to persuade a person to take an unsafe action. Avoid unknown downloads and removable media, and use only trusted sources for software, files, and storage devices.",
+    "source": "CISA, Avoiding Social Engineering and Phishing Attacks",
+    "source_url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/avoiding-social-engineering-and-phishing-attacks"
+  },
+  {
+    "id": "KB-ACCOUNT-TAKEOVER-001",
+    "topic": "account takeover",
+    "title": "What is account takeover?",
+    "keywords": ["account takeover", "account hacked", "takeover", "locked out of account"],
+    "answer": "Account takeover happens when someone gains control of another person's online account, often using stolen or reused credentials. Warning signs include password-reset notices you did not request, unfamiliar sign-ins, or changed recovery details. Change the password from the official site, sign out other sessions if available, enable MFA, and contact the provider.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-CREDENTIAL-THEFT-001",
+    "topic": "credential theft",
+    "title": "Protect against credential theft",
+    "keywords": ["credential theft", "stolen credentials", "password stolen", "login stolen"],
+    "answer": "Credential theft is the unauthorized obtaining of usernames, passwords, passkeys, recovery codes, or authentication tokens. Phishing, malware, data breaches, and password reuse can lead to it. Use a unique password for every account, enable MFA, and never enter credentials through an unexpected link.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-PERSONAL-DATA-001",
+    "topic": "personal data protection",
+    "title": "Protect personal data",
+    "keywords": ["personal data protection", "protect personal data", "personal information security", "sensitive information"],
+    "answer": "Protect personal data by sharing only what is necessary, checking privacy settings and app permissions, using strong unique passwords and MFA, and avoiding suspicious links or forms. Treat identity details, financial information, government identifiers, and account recovery information as sensitive.",
+    "source": "CISA, Secure Our World",
+    "source_url": "https://www.cisa.gov/secure-our-world"
+  },
+  {
+    "id": "KB-ONLINE-SHOPPING-FRAUD-001",
+    "topic": "online shopping fraud",
+    "title": "Avoid online shopping fraud",
+    "keywords": ["online shopping fraud", "shopping scam", "fake store", "ecommerce fraud"],
+    "answer": "Online shopping fraud can involve fake stores, counterfeit goods, non-delivery, or deceptive payment requests. Research an unfamiliar seller, be skeptical of unusually low prices, pay through secure methods that offer appropriate protections, and avoid sellers who demand gift cards, cryptocurrency, or direct transfers.",
+    "source": "FTC, How To Avoid a Scam",
+    "source_url": "https://consumer.ftc.gov/articles/how-avoid-scam"
+  },
+  {
+    "id": "KB-ITACT-70B-002",
+    "topic": "IT Act Section 70B",
+    "title": "Section 70B of the IT Act",
+    "keywords": ["section 70B", "IT Act 70B", "CERT-In section 70B", "Indian Computer Emergency Response Team"],
+    "answer": "Section 70B of the Information Technology Act provides for the Indian Computer Emergency Response Team, known as CERT-In, and specifies its role in serving as the national agency for specified cybersecurity functions. CERT-In issues alerts and advisories and coordinates activities within its statutory role.",
+    "source": "CERT-In, Directions under Section 70B",
+    "source_url": "https://www.cert-in.org.in/Directions70B.jsp"
+  }
+]

@@ -5,6 +5,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from .knowledge_base import KnowledgeArticle, KnowledgeBase
+from .ollama import OllamaClient
+from .prompts import SYSTEM_PROMPT
 
 
 @dataclass(frozen=True)
@@ -15,10 +17,11 @@ class ChatResponse:
 
 
 class CybersecurityChatbot:
-    def __init__(self, knowledge_base: KnowledgeBase):
+    def __init__(self, knowledge_base: KnowledgeBase, ollama: OllamaClient):
         self.knowledge_base = knowledge_base
+        self.ollama = ollama
 
-    def answer(self, question: str) -> ChatResponse:
+    def answer(self, question: str, history: list[dict[str, str]] | None = None) -> ChatResponse:
         question = question.strip()
         if not question:
             return ChatResponse("Ask a cybersecurity awareness question to get started.", ())
@@ -31,15 +34,16 @@ class CybersecurityChatbot:
             )
 
         articles = tuple(self.knowledge_base.search(question))
-        if not articles:
-            return ChatResponse(
-                "I do not have a source-backed answer for that question yet. Ask about phishing, malware, ransomware, passwords, scams, social engineering, or safe browsing, or contact your institution's IT/security team for an incident.",
-                (),
+        messages = [{"role": "system", "content": SYSTEM_PROMPT}]
+        if articles:
+            references = "\n\n".join(
+                f"{article.title}: {article.answer}\nSource: {article.source} ({article.source_url})"
+                for article in articles
             )
-
-        primary = articles[0]
-        message = f"{primary.answer}\n\nSource: {primary.source} ({primary.source_url})"
-        return ChatResponse(message, articles)
+            messages.append({"role": "system", "content": f"Optional local reference notes:\n{references}"})
+        messages.extend(history or [])
+        messages.append({"role": "user", "content": question})
+        return ChatResponse(self.ollama.chat(messages), articles)
 
     @staticmethod
     def _looks_like_offensive_request(question: str) -> bool:

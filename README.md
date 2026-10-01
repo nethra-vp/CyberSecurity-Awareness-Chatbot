@@ -47,17 +47,15 @@ Use `.env.example` as a safe template. `.env` is excluded from Git and contains 
 ## Run locally
 
 ```powershell
-C:/Users/prabh/AppData/Local/Programs/Python/Python312/python.exe -m pip install -r requirements.txt
-C:/Users/prabh/AppData/Local/Programs/Python/Python312/python.exe -m flask --app app.main run --debug
+pip install -r requirements.txt
+flask --app app.main run --debug
 ```
 
 Open `http://127.0.0.1:5000`. Run tests with:
 
 ```powershell
-C:/Users/prabh/AppData/Local/Programs/Python/Python312/python.exe -m pytest -q
+-m pytest -q
 ```
-
-For the notebook, open `notebooks/cybersecurity_chatbot_demo.ipynb` from the project root.
 
 ## Suggested next steps
 
